@@ -6,7 +6,7 @@
 
 **96** 個公開專案 ・ **50** 個已發佈 ・ **22** 個可直接線上使用
 
-<a href="https://achir1015.github.io/zms-projects/app/"><img src="https://achir1015.github.io/zms-projects/data/icons/_online.png" width="172" height="40" alt="開啟線上專案總覽"></a> <a href="https://github.com/achir1015/zms-projects/releases/latest"><img src="https://achir1015.github.io/zms-projects/data/icons/_download.png" width="176" height="40" alt="下載專案彙整 App"></a>
+<a href="https://achir1015.github.io/zms-projects/app/"><img src="https://achir1015.github.io/zms-projects/data/icons/btn-online.png" width="172" height="40" alt="開啟線上專案總覽"></a> <a href="https://github.com/achir1015/zms-projects/releases/latest"><img src="https://achir1015.github.io/zms-projects/data/icons/btn-download.png" width="176" height="40" alt="下載專案彙整 App"></a>
 
 </div>
 
