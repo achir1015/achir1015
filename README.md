@@ -4,7 +4,7 @@
 
 小柯機器人 ・ 資料助秘 ・ 眼動鼠 ・ ESP32 AI 機器人 ・ 3D 列印 ・ 長照
 
-**107** 個公開專案 ・ **60** 個已發佈 ・ **23** 個可直接線上使用
+**108** 個公開專案 ・ **61** 個已發佈 ・ **23** 個可直接線上使用
 
 <a href="https://achir1015.github.io/zms-projects/app/"><img src="https://achir1015.github.io/zms-projects/data/icons/btn-online.png" width="172" height="40" alt="開啟線上專案總覽"></a> <a href="https://github.com/achir1015/zms-projects/releases/latest"><img src="https://achir1015.github.io/zms-projects/data/icons/btn-download.png" width="176" height="40" alt="下載專案彙整 App"></a>
 
@@ -12,7 +12,7 @@
 
 > 想找某個專案、看 README、播放影片，請開 **[線上專案總覽](https://achir1015.github.io/zms-projects/app/)**（可搜尋、依分類與平台篩選）。
 
-**分類：** [🖨️ 3D列印（6）](#cat-3dE58897E58DB0) ・ [🔌 ESP32-S3（9）](#cat-esp32-s3) ・ [🩺 長照（16）](#cat-E995B7E785A7) ・ [🗂️ 資料助秘（14）](#cat-E8B387E69699E58AA9E7A798) ・ [🎮 遊戲（12）](#cat-E9818AE688B2) ・ [👁️ 眼動鼠（6）](#cat-E79CBCE58B95E9BCA0) ・ [🤖 小柯機器人（19）](#cat-E5B08FE69FAFE6A99FE599A8E4BABA) ・ [📁 勞保退休（2）](#cat-E58B9EE4BF9DE98080E4BC91) ・ [📁 專案整合（1）](#cat-E5B088E6A188E695B4E59088) ・ [📁 工具（13）](#cat-E5B7A5E585B7) ・ [📁 歌曲創意（2）](#cat-E6AD8CE69BB2E589B5E6848F) ・ [📁 測驗（1）](#cat-E6B8ACE9A997) ・ [📁 影音剪輯（3）](#cat-E5BDB1E99FB3E589AAE8BCAF) ・ [📁 語音創意（3）](#cat-E8AA9EE99FB3E589B5E6848F)
+**分類：** [🖨️ 3D列印（6）](#cat-3dE58897E58DB0) ・ [🔌 ESP32-S3（9）](#cat-esp32-s3) ・ [🩺 長照（17）](#cat-E995B7E785A7) ・ [🗂️ 資料助秘（15）](#cat-E8B387E69699E58AA9E7A798) ・ [🎮 遊戲（12）](#cat-E9818AE688B2) ・ [👁️ 眼動鼠（6）](#cat-E79CBCE58B95E9BCA0) ・ [🤖 小柯機器人（19）](#cat-E5B08FE69FAFE6A99FE599A8E4BABA) ・ [📁 其他（1）](#cat-E585B6E4BB96) ・ [📁 勞保（2）](#cat-E58B9EE4BF9D) ・ [📁 歌曲創意（1）](#cat-E6AD8CE69BB2E589B5E6848F) ・ [📁 影音編輯（3）](#cat-E5BDB1E99FB3E7B7A8E8BCAF) ・ [📁 語音創意（3）](#cat-E8AA9EE99FB3E589B5E6848F) ・ [📁 工具軟體（14）](#cat-E5B7A5E585B7E8BB9FE9AB94)
 
 <a id="cat-3dE58897E58DB0"></a>
 
@@ -45,7 +45,7 @@
 
 <a id="cat-E995B7E785A7"></a>
 
-## 🩺 長照（16）
+## 🩺 長照（17）
 
 | 專案 | 已發佈平台 | 取得 |
 |---|---|---|
@@ -62,16 +62,18 @@
 | <img src="https://achir1015.github.io/zms-projects/data/icons/care-exam-practice.png" width="44" height="44" align="left" alt="">**[照服員術科練習本](https://github.com/achir1015/care-exam-practice)** | — | — |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/A13_input.png" width="44" height="44" align="left" alt="">**[A13_input](https://github.com/achir1015/A13_input)**<br><sub>A13輸入</sub> | — | — |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/hr-shift.png" width="44" height="44" align="left" alt="">**[hr-shift](https://github.com/achir1015/hr-shift)**<br><sub>排班管理系統</sub> | — | — |
+| <img src="https://achir1015.github.io/zms-projects/data/icons/quiz.png" width="44" height="44" align="left" alt="">**[quiz 照顧服務員單一級技術士學科測驗  網址](https://github.com/achir1015/quiz)**<br><sub>照顧服務員單一級技術士學科測驗</sub> | — | — |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/A13web.png" width="44" height="44" align="left" alt="">**[A13web](https://github.com/achir1015/A13web)** | — | — |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/monthly-schedule.png" width="44" height="44" align="left" alt="">**[monthly-schedule](https://github.com/achir1015/monthly-schedule)**<br><sub>PDF轉入月份班表</sub> | — | — |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/prompt-skill.png" width="44" height="44" align="left" alt="">**[prompt-skill](https://github.com/achir1015/prompt-skill)**<br><sub>以長照為主題、整合 NotebookLM 資料來源，並引導至 Gemini Pro Canvas 的簡報提示詞產生器。</sub> | — | — |
 
 <a id="cat-E8B387E69699E58AA9E7A798"></a>
 
-## 🗂️ 資料助秘（14）
+## 🗂️ 資料助秘（15）
 
 | 專案 | 已發佈平台 | 取得 |
 |---|---|---|
+| <img src="https://achir1015.github.io/zms-projects/data/icons/zms-lyrics.png" width="44" height="44" align="left" alt="">**[資料助秘歌詞字幕編輯](https://github.com/achir1015/zms-lyrics)**<br><sub>仿 Aegisub 的卡拉OK歌詞字幕編輯，語音轉字幕、依波形細調、函數名稱套用卡拉OK特效、KTV 影片輸出、MCP</sub> | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v1.0.3](https://github.com/achir1015/zms-lyrics/releases/tag/v1.0.3) |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/zms-projects.png" width="44" height="44" align="left" alt="">**[資料助秘專案彙整](https://github.com/achir1015/zms-projects)**<br><sub>彙整 GitHub 專案（README 主題、發佈版本、影片）、分類、六平台進度、待辦；MariaDB＋權限</sub> | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v1.4.0](https://github.com/achir1015/zms-projects/releases/tag/v1.4.0) ・ [🎬 影片](https://github.com/user-attachments/assets/e6c93ffa-3455-43ab-93ed-f8085f004e47) |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/zms-office.png" width="44" height="44" align="left" alt="">**[資料助秘文件office彙整](https://github.com/achir1015/zms-office)**<br><sub>免費的 DataWord／DataExcel／DataPowerPoint／DataPDF／DataDiag…</sub> | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v0.9.0](https://github.com/achir1015/zms-office/releases/tag/v0.9.0) ・ [🎬 影片](https://github.com/user-attachments/assets/8c87f269-3076-4f11-92a7-58d5b29bd03f) |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/zms-flipbook.png" width="44" height="44" align="left" alt="">**[資料助秘電子書翻頁](https://github.com/achir1015/zms-flipbook)**<br><sub>PDF、圖片、簡報、Word、網頁變成頁角掀起翻頁的電子書；眼控、放大鏡、自然人聲朗讀（漸凍人友善）</sub> | `Windows` `Mac` | [⬇️ 下載 v1.0.1](https://github.com/achir1015/zms-flipbook/releases/tag/v1.0.1) |
@@ -145,29 +147,58 @@
 | <img src="https://achir1015.github.io/zms-projects/data/icons/xiaoke-pdf.png" width="44" height="44" align="left" alt="">**[小柯文件PDF助手（XiaoKePdf）](https://github.com/achir1015/xiaoke-pdf)**<br><sub>小柯文件PDF助手：手機版 PDF 閱讀與編輯 Android App（參考 PdfCraft）—編輯文字、註解、表單、簽署、整理頁面、合…</sub> | `Android` | [⬇️ 下載 v1.2.0](https://github.com/achir1015/xiaoke-pdf/releases/tag/v1.2.0) |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/xiaoke-stock.png" width="44" height="44" align="left" alt="">**[小柯股市助手（XiaoKeStock）](https://github.com/achir1015/xiaoke-stock)**<br><sub>小柯股市助手：Android 看盤 App（自選、K線、排行、選股、到價提醒），只用公開資料</sub> | `Android` | [⬇️ 下載 v1.1.0](https://github.com/achir1015/xiaoke-stock/releases/tag/v1.1.0) |
 
-<a id="cat-E58B9EE4BF9DE98080E4BC91"></a>
+<a id="cat-E585B6E4BB96"></a>
 
-## 📁 勞保退休（2）
+## 📁 其他（1）
+
+| 專案 | 已發佈平台 | 取得 |
+|---|---|---|
+| <img src="https://achir1015.github.io/zms-projects/data/icons/indextts2-taiwan-tts.png" width="44" height="44" align="left" alt="">**[🎙️ 台灣語音 MP3 工具（IndexTTS2 網頁版）](https://github.com/achir1015/indextts2-taiwan-tts)**<br><sub>用index TTS2製作線上html版語音工具。文字轉語音mp3的工具。</sub> | — | — |
+
+<a id="cat-E58B9EE4BF9D"></a>
+
+## 📁 勞保（2）
 
 | 專案 | 已發佈平台 | 取得 |
 |---|---|---|
 | <img src="https://achir1015.github.io/zms-projects/data/icons/Labor-Insurance-and-Retirement.png" width="44" height="44" align="left" alt="">**[Labor-Insurance-and-Retirement勞保 · 勞退 查詢系統](https://github.com/achir1015/Labor-Insurance-and-Retirement)**<br><sub>勞保 · 勞退 查詢系統</sub> | — | — |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/labor-insurance-manager.png" width="44" height="44" align="left" alt="">**[labor-insurance-manager 🎖️ 勞保資料管理](https://github.com/achir1015/labor-insurance-manager)**<br><sub>🎖️ 勞保資料管理</sub> | — | — |
 
-<a id="cat-E5B088E6A188E695B4E59088"></a>
+<a id="cat-E6AD8CE69BB2E589B5E6848F"></a>
 
-## 📁 專案整合（1）
+## 📁 歌曲創意（1）
+
+| 專案 | 已發佈平台 | 取得 |
+|---|---|---|
+| <img src="https://achir1015.github.io/zms-projects/data/icons/suno-song.png" width="44" height="44" align="left" alt="">**[suno-song](https://github.com/achir1015/suno-song)**<br><sub>管理你下載好的 Suno 歌曲（MP3 + 歌詞 txt），依 Playlist 分類、播放、瀏覽歌詞</sub> | — | — |
+
+<a id="cat-E5BDB1E99FB3E7B7A8E8BCAF"></a>
+
+## 📁 影音編輯（3）
+
+| 專案 | 已發佈平台 | 取得 |
+|---|---|---|
+| <img src="https://achir1015.github.io/zms-projects/data/icons/video-cut.png" width="44" height="44" align="left" alt="">**[video-cut 視頻剪輯系統工具](https://github.com/achir1015/video-cut)**<br><sub>視頻剪輯系統工具</sub> | — | — |
+| <img src="https://achir1015.github.io/zms-projects/data/icons/do-video.png" width="44" height="44" align="left" alt="">**[do-video線上螢幕錄影](https://github.com/achir1015/do-video)**<br><sub>用純瀏覽器 Web API（不是 Google Apps Script），因為螢幕錄影必須在使用者的瀏覽器端執行。</sub> | — | — |
+| <img src="https://achir1015.github.io/zms-projects/data/icons/video.png" width="44" height="44" align="left" alt="">**[video](https://github.com/achir1015/video)**<br><sub>規劃會員影片串流系統架構與播放器實現方案。</sub> | — | — |
+
+<a id="cat-E8AA9EE99FB3E589B5E6848F"></a>
+
+## 📁 語音創意（3）
+
+| 專案 | 已發佈平台 | 取得 |
+|---|---|---|
+| <img src="https://achir1015.github.io/zms-projects/data/icons/Youtubo-to-mp3-get-txt-.png" width="44" height="44" align="left" alt="">**[Youtubo-to-mp3-get-txt-  語音轉文字工具](https://github.com/achir1015/Youtubo-to-mp3-get-txt-)**<br><sub>Speech-to-Text Tool 使用 OpenAI Whisper 轉錄 YouTube 影片 → 可選 GPT 整理標點 → 下…</sub> | — | — |
+| <img src="https://achir1015.github.io/zms-projects/data/icons/yt-to-mp3.png" width="44" height="44" align="left" alt="">**[yt-to-mp3](https://github.com/achir1015/yt-to-mp3)**<br><sub>你在瀏覽器貼上 YouTube 網址，按下載後就自動轉成 mp3，檔名用影片標題命名。</sub> | — | — |
+| <img src="https://achir1015.github.io/zms-projects/data/icons/mp3-to-transcript-srt.png" width="44" height="44" align="left" alt="">**[mp3-to-transcript-srt](https://github.com/achir1015/mp3-to-transcript-srt)**<br><sub>語音轉文字功能</sub> | — | — |
+
+<a id="cat-E5B7A5E585B7E8BB9FE9AB94"></a>
+
+## 📁 工具軟體（14）
 
 | 專案 | 已發佈平台 | 取得 |
 |---|---|---|
 | <img src="https://achir1015.github.io/zms-projects/data/icons/project-hub.png" width="44" height="44" align="left" alt="">**[project-hub Achir1015專案彙整](https://github.com/achir1015/project-hub)** | — | — |
-
-<a id="cat-E5B7A5E585B7"></a>
-
-## 📁 工具（13）
-
-| 專案 | 已發佈平台 | 取得 |
-|---|---|---|
 | <img src="https://achir1015.github.io/zms-projects/data/icons/xreal-air2pro-windows.png" width="44" height="44" align="left" alt="">**[XREAL Air 2 Pro 在 Windows 11 筆電上使用（spacedesk + iPhone 方案）](https://github.com/achir1015/xreal-air2pro-windows)**<br><sub>XREAL Air 2 Pro 在不支援 USB-C 影像輸出的 Windows 11 筆電上使用：spacedesk + iPhone …</sub> | — | [🍎 App Store](https://apps.apple.com/tw/app/id1069217220) |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/nano-banana-prompt-lab.png" width="44" height="44" align="left" alt="">**[nano-banana-prompt-lab](https://github.com/achir1015/nano-banana-prompt-lab)**<br><sub>把十大秘訣，變成可直接貼上的提示詞</sub> | — | — |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/repair-quote.png" width="44" height="44" align="left" alt="">**[repair-quote  維修報價](https://github.com/achir1015/repair-quote)**<br><sub>維修報價</sub> | — | — |
@@ -182,43 +213,6 @@
 | <img src="https://achir1015.github.io/zms-projects/data/icons/SCAMGUARD.png" width="44" height="44" align="left" alt="">**[SCAMGUARD](https://github.com/achir1015/SCAMGUARD)**<br><sub>AI 詐騙郵件偵測系統 v2.0 — 本地測試版</sub> | — | — |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/resources.png" width="44" height="44" align="left" alt="">**[resources  網址](https://github.com/achir1015/resources)**<br><sub>資源中心 實用工具、下載資源、外部連結一應俱全</sub> | — | — |
 
-<a id="cat-E6AD8CE69BB2E589B5E6848F"></a>
-
-## 📁 歌曲創意（2）
-
-| 專案 | 已發佈平台 | 取得 |
-|---|---|---|
-| <img src="https://achir1015.github.io/zms-projects/data/icons/suno-song.png" width="44" height="44" align="left" alt="">**[suno-song](https://github.com/achir1015/suno-song)**<br><sub>管理你下載好的 Suno 歌曲（MP3 + 歌詞 txt），依 Playlist 分類、播放、瀏覽歌詞</sub> | — | — |
-| <img src="https://achir1015.github.io/zms-projects/data/icons/mp3-to-transcript-srt.png" width="44" height="44" align="left" alt="">**[mp3-to-transcript-srt](https://github.com/achir1015/mp3-to-transcript-srt)**<br><sub>語音轉文字功能</sub> | — | — |
-
-<a id="cat-E6B8ACE9A997"></a>
-
-## 📁 測驗（1）
-
-| 專案 | 已發佈平台 | 取得 |
-|---|---|---|
-| <img src="https://achir1015.github.io/zms-projects/data/icons/quiz.png" width="44" height="44" align="left" alt="">**[quiz 照顧服務員單一級技術士學科測驗  網址](https://github.com/achir1015/quiz)**<br><sub>照顧服務員單一級技術士學科測驗</sub> | — | — |
-
-<a id="cat-E5BDB1E99FB3E589AAE8BCAF"></a>
-
-## 📁 影音剪輯（3）
-
-| 專案 | 已發佈平台 | 取得 |
-|---|---|---|
-| <img src="https://achir1015.github.io/zms-projects/data/icons/video-cut.png" width="44" height="44" align="left" alt="">**[video-cut 視頻剪輯系統工具](https://github.com/achir1015/video-cut)**<br><sub>視頻剪輯系統工具</sub> | — | — |
-| <img src="https://achir1015.github.io/zms-projects/data/icons/do-video.png" width="44" height="44" align="left" alt="">**[do-video線上螢幕錄影](https://github.com/achir1015/do-video)**<br><sub>用純瀏覽器 Web API（不是 Google Apps Script），因為螢幕錄影必須在使用者的瀏覽器端執行。</sub> | — | — |
-| <img src="https://achir1015.github.io/zms-projects/data/icons/video.png" width="44" height="44" align="left" alt="">**[video](https://github.com/achir1015/video)**<br><sub>規劃會員影片串流系統架構與播放器實現方案。</sub> | — | — |
-
-<a id="cat-E8AA9EE99FB3E589B5E6848F"></a>
-
-## 📁 語音創意（3）
-
-| 專案 | 已發佈平台 | 取得 |
-|---|---|---|
-| <img src="https://achir1015.github.io/zms-projects/data/icons/indextts2-taiwan-tts.png" width="44" height="44" align="left" alt="">**[🎙️ 台灣語音 MP3 工具（IndexTTS2 網頁版）](https://github.com/achir1015/indextts2-taiwan-tts)**<br><sub>用index TTS2製作線上html版語音工具。文字轉語音mp3的工具。</sub> | — | — |
-| <img src="https://achir1015.github.io/zms-projects/data/icons/Youtubo-to-mp3-get-txt-.png" width="44" height="44" align="left" alt="">**[Youtubo-to-mp3-get-txt-  語音轉文字工具](https://github.com/achir1015/Youtubo-to-mp3-get-txt-)**<br><sub>Speech-to-Text Tool 使用 OpenAI Whisper 轉錄 YouTube 影片 → 可選 GPT 整理標點 → 下…</sub> | — | — |
-| <img src="https://achir1015.github.io/zms-projects/data/icons/yt-to-mp3.png" width="44" height="44" align="left" alt="">**[yt-to-mp3](https://github.com/achir1015/yt-to-mp3)**<br><sub>你在瀏覽器貼上 YouTube 網址，按下載後就自動轉成 mp3，檔名用影片標題命名。</sub> | — | — |
-
 ---
 
-<sub>這份總表由 <a href="https://github.com/achir1015/zms-projects">資料助秘專案彙整</a> 自動產生（2026-11-27 更新）。系統開發：吳玉柱 先生 與 Claude AI Opus 5.5</sub>
+<sub>這份總表由 <a href="https://github.com/achir1015/zms-projects">資料助秘專案彙整</a> 自動產生（2026-11-29 更新）。系統開發：吳玉柱 先生 與 Claude AI Opus 5.5</sub>
