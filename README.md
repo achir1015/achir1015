@@ -4,7 +4,7 @@
 
 小柯機器人 ・ 資料助秘 ・ 眼動鼠 ・ ESP32 AI 機器人 ・ 3D 列印 ・ 長照
 
-**108** 個公開專案 ・ **61** 個已發佈 ・ **23** 個可直接線上使用
+**111** 個公開專案 ・ **64** 個已發佈 ・ **23** 個可直接線上使用
 
 <a href="https://achir1015.github.io/zms-projects/app/"><img src="https://achir1015.github.io/zms-projects/data/icons/btn-online.png" width="172" height="40" alt="開啟線上專案總覽"></a> <a href="https://github.com/achir1015/zms-projects/releases/latest"><img src="https://achir1015.github.io/zms-projects/data/icons/btn-download.png" width="176" height="40" alt="下載專案彙整 App"></a>
 
@@ -12,7 +12,7 @@
 
 > 想找某個專案、看 README、播放影片，請開 **[線上專案總覽](https://achir1015.github.io/zms-projects/app/)**（可搜尋、依分類與平台篩選）。
 
-**分類：** [🖨️ 3D列印（6）](#cat-3dE58897E58DB0) ・ [🔌 ESP32-S3（9）](#cat-esp32-s3) ・ [🩺 長照（17）](#cat-E995B7E785A7) ・ [🗂️ 資料助秘（15）](#cat-E8B387E69699E58AA9E7A798) ・ [🎮 遊戲（12）](#cat-E9818AE688B2) ・ [👁️ 眼動鼠（6）](#cat-E79CBCE58B95E9BCA0) ・ [🤖 小柯機器人（19）](#cat-E5B08FE69FAFE6A99FE599A8E4BABA) ・ [📁 其他（1）](#cat-E585B6E4BB96) ・ [📁 勞保（2）](#cat-E58B9EE4BF9D) ・ [📁 歌曲創意（1）](#cat-E6AD8CE69BB2E589B5E6848F) ・ [📁 影音編輯（3）](#cat-E5BDB1E99FB3E7B7A8E8BCAF) ・ [📁 語音創意（3）](#cat-E8AA9EE99FB3E589B5E6848F) ・ [📁 工具軟體（14）](#cat-E5B7A5E585B7E8BB9FE9AB94)
+**分類：** [🖨️ 3D列印（6）](#cat-3dE58897E58DB0) ・ [🔌 ESP32-S3（9）](#cat-esp32-s3) ・ [🩺 長照（17）](#cat-E995B7E785A7) ・ [🗂️ 資料助秘（18）](#cat-E8B387E69699E58AA9E7A798) ・ [🎮 遊戲（12）](#cat-E9818AE688B2) ・ [👁️ 眼動鼠（6）](#cat-E79CBCE58B95E9BCA0) ・ [🤖 小柯機器人（19）](#cat-E5B08FE69FAFE6A99FE599A8E4BABA) ・ [📁 其他（1）](#cat-E585B6E4BB96) ・ [📁 勞保（2）](#cat-E58B9EE4BF9D) ・ [📁 歌曲創意（1）](#cat-E6AD8CE69BB2E589B5E6848F) ・ [📁 影音編輯（3）](#cat-E5BDB1E99FB3E7B7A8E8BCAF) ・ [📁 語音創意（3）](#cat-E8AA9EE99FB3E589B5E6848F) ・ [📁 工具軟體（14）](#cat-E5B7A5E585B7E8BB9FE9AB94)
 
 <a id="cat-3dE58897E58DB0"></a>
 
@@ -69,13 +69,16 @@
 
 <a id="cat-E8B387E69699E58AA9E7A798"></a>
 
-## 🗂️ 資料助秘（15）
+## 🗂️ 資料助秘（18）
 
 | 專案 | 已發佈平台 | 取得 |
 |---|---|---|
-| <img src="https://achir1015.github.io/zms-projects/data/icons/zms-lyrics.png" width="44" height="44" align="left" alt="">**[資料助秘歌詞字幕編輯](https://github.com/achir1015/zms-lyrics)**<br><sub>仿 Aegisub 的卡拉OK歌詞字幕編輯，語音轉字幕、依波形細調、函數名稱套用卡拉OK特效、KTV 影片輸出、MCP</sub> | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v1.0.3](https://github.com/achir1015/zms-lyrics/releases/tag/v1.0.3) |
+| <img src="https://achir1015.github.io/zms-projects/data/icons/zms-lyrics.png" width="44" height="44" align="left" alt="">**[資料助秘歌詞字幕編輯](https://github.com/achir1015/zms-lyrics)**<br><sub>仿 Aegisub 的卡拉OK歌詞字幕編輯，語音轉字幕、依波形細調、函數名稱套用卡拉OK特效、KTV 影片輸出、MCP</sub> | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v1.2.1](https://github.com/achir1015/zms-lyrics/releases/tag/v1.2.1) ・ [🎬 影片](https://github.com/user-attachments/assets/ec5e23c9-5a79-403f-8373-6d051679669c) |
+| <img src="https://achir1015.github.io/zms-projects/data/icons/zms-screencam.png" width="44" height="44" align="left" alt="">**[資料助秘簡報與螢幕錄影](https://github.com/achir1015/zms-screencam)**<br><sub>簡報錄影、螢幕錄影、剪接、索引、註解、測驗、字幕動態特效，匯出 MP4／網頁播放器／SCORM；MCP AI 助理</sub> | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v1.0.1](https://github.com/achir1015/zms-screencam/releases/tag/v1.0.1) ・ [🎬 影片](https://github.com/user-attachments/assets/c1961618-6564-4bb7-9b72-e8fe81aa6b51) |
+| <img src="https://achir1015.github.io/zms-projects/data/icons/zms-office.png" width="44" height="44" align="left" alt="">**[資料助秘文件office彙整](https://github.com/achir1015/zms-office)**<br><sub>免費的 DataWord／DataExcel／DataPowerPoint／DataPDF／DataDiag…</sub> | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v0.9.2](https://github.com/achir1015/zms-office/releases/tag/v0.9.2) ・ [🎬 影片](https://github.com/user-attachments/assets/8c87f269-3076-4f11-92a7-58d5b29bd03f) |
+| <img src="https://achir1015.github.io/zms-projects/data/icons/zms-data-assistant-blocks.png" width="44" height="44" align="left" alt="">**[資料助秘積木工具](https://github.com/achir1015/zms-data-assistant-blocks)** | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v1.0.0](https://github.com/achir1015/zms-data-assistant-blocks/releases/tag/v1.0.0) ・ [🎬 影片](https://github.com/user-attachments/assets/f794af4c-8d40-421c-a017-61648aec159a) |
+| <img src="https://achir1015.github.io/zms-projects/data/icons/zms-suno-lyrics.png" width="44" height="44" align="left" alt="">**[Suno 歌詞產生器](https://github.com/achir1015/zms-suno-lyrics)** | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v1.2.6](https://github.com/achir1015/zms-suno-lyrics/releases/tag/v1.2.6) ・ [🎬 影片](https://github.com/user-attachments/assets/cfecc45d-2747-4fb0-8d7a-b40db7822199) |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/zms-projects.png" width="44" height="44" align="left" alt="">**[資料助秘專案彙整](https://github.com/achir1015/zms-projects)**<br><sub>彙整 GitHub 專案（README 主題、發佈版本、影片）、分類、六平台進度、待辦；MariaDB＋權限</sub> | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v1.4.0](https://github.com/achir1015/zms-projects/releases/tag/v1.4.0) ・ [🎬 影片](https://github.com/user-attachments/assets/e6c93ffa-3455-43ab-93ed-f8085f004e47) |
-| <img src="https://achir1015.github.io/zms-projects/data/icons/zms-office.png" width="44" height="44" align="left" alt="">**[資料助秘文件office彙整](https://github.com/achir1015/zms-office)**<br><sub>免費的 DataWord／DataExcel／DataPowerPoint／DataPDF／DataDiag…</sub> | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v0.9.0](https://github.com/achir1015/zms-office/releases/tag/v0.9.0) ・ [🎬 影片](https://github.com/user-attachments/assets/8c87f269-3076-4f11-92a7-58d5b29bd03f) |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/zms-flipbook.png" width="44" height="44" align="left" alt="">**[資料助秘電子書翻頁](https://github.com/achir1015/zms-flipbook)**<br><sub>PDF、圖片、簡報、Word、網頁變成頁角掀起翻頁的電子書；眼控、放大鏡、自然人聲朗讀（漸凍人友善）</sub> | `Windows` `Mac` | [⬇️ 下載 v1.0.1](https://github.com/achir1015/zms-flipbook/releases/tag/v1.0.1) |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/zms-pwfinder.png" width="44" height="44" align="left" alt="">**[資料助秘 密碼查找器](https://github.com/achir1015/zms-pwfinder)** | `Windows` `Mac` | [⬇️ 下載 v1.0.0](https://github.com/achir1015/zms-pwfinder/releases/tag/v1.0.0) |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/zms-family-album.png" width="44" height="44" align="left" alt="">**[資料助秘家庭相簿編輯](https://github.com/achir1015/zms-family-album)**<br><sub>相片影片做成有轉場、字幕、音樂的相簿影片（Windows／之後 Mac、線上、手機）</sub> | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v0.9.2](https://github.com/achir1015/zms-family-album/releases/tag/v0.9.2) ・ [🎬 影片](https://github.com/user-attachments/assets/bcbe37b0-3711-4703-bc96-c554770d423e) |
@@ -127,11 +130,11 @@
 
 | 專案 | 已發佈平台 | 取得 |
 |---|---|---|
+| <img src="https://achir1015.github.io/zms-projects/data/icons/xiaoke-shift.png" width="44" height="44" align="left" alt="">**[小柯班表助手（XiaoKe Shift）](https://github.com/achir1015/xiaoke-shift)** | `iPhone` `iPad` `Android` | [⬇️ 下載 v1.2.1](https://github.com/achir1015/xiaoke-shift/releases/tag/v1.2.1) ・ [🍎 App Store](https://apps.apple.com/tw/app/id6832798163) ・ [🎬 影片](https://github.com/user-attachments/assets/cb08328b-99ed-4308-8686-ba1c95cf4373) |
+| <img src="https://achir1015.github.io/zms-projects/data/icons/xiaoke-compress.png" width="44" height="44" align="left" alt="">**[小柯機器人MP4影片壓縮工具](https://github.com/achir1015/xiaoke-compress)**<br><sub>影片、圖片、音訊一鍵壓縮成小檔案（指定大小、硬體加速、前後比較、語音教學）</sub> | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v1.3.0](https://github.com/achir1015/xiaoke-compress/releases/tag/v1.3.0) ・ [🎬 影片](https://github.com/user-attachments/assets/ccf413aa-00d8-4201-9962-4baef69e6d4b) |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/xiaoke-storyvideo.png" width="44" height="44" align="left" alt="">**[小柯機器人文字與圖像轉影音工具](https://github.com/achir1015/xiaoke-storyvideo)**<br><sub>故事文案＋角色九宮格 → AI 寫實鏡頭影片、分齡分性別配音、SRT 逐字稿</sub> | `Windows` `Mac` `線上版` | [⬇️ 下載 v1.4.1](https://github.com/achir1015/xiaoke-storyvideo/releases/tag/v1.4.1) ・ [🌐 線上版](https://github.com/achir1015/xiaoke-storyvideo/releases/latest) ・ [🎬 影片](https://github.com/user-attachments/assets/f7d23d3f-21fb-4209-a80b-2aa75f40ce67) |
-| <img src="https://achir1015.github.io/zms-projects/data/icons/xiaoke-compress.png" width="44" height="44" align="left" alt="">**[小柯機器人MP4影片壓縮工具](https://github.com/achir1015/xiaoke-compress)**<br><sub>影片、圖片、音訊一鍵壓縮成小檔案（指定大小、硬體加速、前後比較、語音教學）</sub> | `Windows` `Mac` | [⬇️ 下載 v1.2.0](https://github.com/achir1015/xiaoke-compress/releases/tag/v1.2.0) ・ [🎬 影片](https://github.com/user-attachments/assets/ccf413aa-00d8-4201-9962-4baef69e6d4b) |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/xiaoke-video.png" width="44" height="44" align="left" alt="">**[小柯影音剪輯助手](https://github.com/achir1015/xiaoke-video)** | `Windows` `Mac` | [⬇️ 下載 v1.7.2](https://github.com/achir1015/xiaoke-video/releases/tag/v1.7.2) ・ [🍎 App Store](https://apps.apple.com/tw/app/id6833281318) ・ [🎬 影片](https://github.com/user-attachments/assets/ee6193a8-c1f0-4b6f-aead-5e0764343530) |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/xiaoke-ftp.png" width="44" height="44" align="left" alt="">**[小柯機器人FTP助手](https://github.com/achir1015/xiaoke-ftp)**<br><sub>FTP／FTPS／SFTP／WebDAV 雙窗格檔案管理，拖放上傳下載、續傳、限速、區網分享、語音說明、自動更新</sub> | `Windows` `Mac` `線上版` `iPhone` `iPad` `Android` | [⬇️ 下載 v1.2.2](https://github.com/achir1015/xiaoke-ftp/releases/tag/v1.2.2) ・ [🌐 線上版](https://github.com/achir1015/xiaoke-ftp/releases/latest) ・ [🍎 App Store](https://apps.apple.com/tw/app/id6833313649) ・ [🎬 影片](https://github.com/user-attachments/assets/32699b96-3edc-4047-ae67-24b03e51dae6) |
-| <img src="https://achir1015.github.io/zms-projects/data/icons/xiaoke-shift.png" width="44" height="44" align="left" alt="">**[小柯班表助手（XiaoKe Shift）](https://github.com/achir1015/xiaoke-shift)** | `iPhone` `iPad` `Android` | [⬇️ 下載 v1.2.1](https://github.com/achir1015/xiaoke-shift/releases/tag/v1.2.1) ・ [🍎 App Store](https://apps.apple.com/tw/app/id6832798163) ・ [🎬 影片](https://github.com/user-attachments/assets/cb08328b-99ed-4308-8686-ba1c95cf4373) |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/xiaoke-flight.png" width="44" height="44" align="left" alt="">**[小柯機器人3D真實飛行](https://github.com/achir1015/xiaoke-flight)**<br><sub>駕駛客機翱翔臺灣上空，起飛、降落、天氣與機上突發狀況，AI 小柯陪你飛（Godot 線上版）</sub> | `線上版` | [⬇️ 下載 v1.0.1](https://github.com/achir1015/xiaoke-flight/releases/tag/v1.0.1) ・ [🌐 線上版](https://achir1015.github.io/xiaoke-flight/) |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/xiaoke-logistics.png" width="44" height="44" align="left" alt="">**[小柯機器人物流大亨](https://github.com/achir1015/xiaoke-logistics)**<br><sub>小柯機器人系列的舒適倉庫經營模擬（Godot 線上版）</sub> | `線上版` | [⬇️ 下載 v1.2.1](https://github.com/achir1015/xiaoke-logistics/releases/tag/v1.2.1) ・ [🌐 線上版](https://achir1015.github.io/xiaoke-logistics/) |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/xiaoke-suno.png" width="44" height="44" align="left" alt="">**[小柯機器人SUNO工具](https://github.com/achir1015/xiaoke-suno)**<br><sub>批量下載 Suno 歌曲 MP3 與 SRT 字幕（檔名同 Suno 歌名）、邊聽邊看字幕、AI 助手、雲端儲存</sub> | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v1.0.8](https://github.com/achir1015/xiaoke-suno/releases/tag/v1.0.8) |
@@ -215,4 +218,4 @@
 
 ---
 
-<sub>這份總表由 <a href="https://github.com/achir1015/zms-projects">資料助秘專案彙整</a> 自動產生（2026-11-29 更新）。系統開發：吳玉柱 先生 與 Claude AI Opus 5.5</sub>
+<sub>這份總表由 <a href="https://github.com/achir1015/zms-projects">資料助秘專案彙整</a> 自動產生（2026-12-03 更新）。系統開發：吳玉柱 先生 與 Claude AI Opus 5.5</sub>
