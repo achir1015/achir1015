@@ -4,7 +4,7 @@
 
 小柯機器人 ・ 資料助秘 ・ 眼動鼠 ・ ESP32 AI 機器人 ・ 3D 列印 ・ 長照
 
-**116** 個公開專案 ・ **69** 個已發佈 ・ **25** 個可直接線上使用
+**119** 個公開專案 ・ **72** 個已發佈 ・ **27** 個可直接線上使用
 
 <a href="https://achir1015.github.io/zms-projects/app/"><img src="https://achir1015.github.io/zms-projects/data/icons/btn-online.png" width="172" height="40" alt="開啟線上專案總覽"></a> <a href="https://github.com/achir1015/zms-projects/releases/latest"><img src="https://achir1015.github.io/zms-projects/data/icons/btn-download.png" width="176" height="40" alt="下載專案彙整 App"></a>
 
@@ -12,7 +12,7 @@
 
 > 想找某個專案、看 README、播放影片，請開 **[線上專案總覽](https://achir1015.github.io/zms-projects/app/)**（可搜尋、依分類與平台篩選）。
 
-**分類：** [🖨️ 3D列印（7）](#cat-3dE58897E58DB0) ・ [🔌 ESP32-S3（9）](#cat-esp32-s3) ・ [🩺 長照（17）](#cat-E995B7E785A7) ・ [🗂️ 資料助秘（21）](#cat-E8B387E69699E58AA9E7A798) ・ [🎮 遊戲（13）](#cat-E9818AE688B2) ・ [👁️ 眼動鼠（6）](#cat-E79CBCE58B95E9BCA0) ・ [🤖 小柯機器人（19）](#cat-E5B08FE69FAFE6A99FE599A8E4BABA) ・ [📁 其他（1）](#cat-E585B6E4BB96) ・ [📁 勞保（2）](#cat-E58B9EE4BF9D) ・ [📁 歌曲創意（1）](#cat-E6AD8CE69BB2E589B5E6848F) ・ [📁 影音編輯（3）](#cat-E5BDB1E99FB3E7B7A8E8BCAF) ・ [📁 語音創意（3）](#cat-E8AA9EE99FB3E589B5E6848F) ・ [📁 工具軟體（14）](#cat-E5B7A5E585B7E8BB9FE9AB94)
+**分類：** [🖨️ 3D列印（7）](#cat-3dE58897E58DB0) ・ [🔌 ESP32-S3（9）](#cat-esp32-s3) ・ [🩺 長照（17）](#cat-E995B7E785A7) ・ [🗂️ 資料助秘（24）](#cat-E8B387E69699E58AA9E7A798) ・ [🎮 遊戲（13）](#cat-E9818AE688B2) ・ [👁️ 眼動鼠（6）](#cat-E79CBCE58B95E9BCA0) ・ [🤖 小柯機器人（19）](#cat-E5B08FE69FAFE6A99FE599A8E4BABA) ・ [📁 其他（1）](#cat-E585B6E4BB96) ・ [📁 勞保（2）](#cat-E58B9EE4BF9D) ・ [📁 歌曲創意（1）](#cat-E6AD8CE69BB2E589B5E6848F) ・ [📁 影音編輯（3）](#cat-E5BDB1E99FB3E7B7A8E8BCAF) ・ [📁 語音創意（3）](#cat-E8AA9EE99FB3E589B5E6848F) ・ [📁 工具軟體（14）](#cat-E5B7A5E585B7E8BB9FE9AB94)
 
 <a id="cat-3dE58897E58DB0"></a>
 
@@ -70,16 +70,19 @@
 
 <a id="cat-E8B387E69699E58AA9E7A798"></a>
 
-## 🗂️ 資料助秘（21）
+## 🗂️ 資料助秘（24）
 
 | 專案 | 已發佈平台 | 取得 |
 |---|---|---|
+| <img src="https://achir1015.github.io/zms-projects/data/icons/zms-excelcai.png" width="44" height="44" align="left" alt="">**[資料助秘Excel學習CAI](https://github.com/achir1015/zms-excelcai)**<br><sub>虛擬 Excel＋58 課示範動畫與實作、AI 助秘提示、真人語音</sub> | `線上版` | [🌐 線上版](https://achir1015.github.io/zms-excelcai/) |
+| <img src="https://achir1015.github.io/zms-projects/data/icons/zms-archive.png" width="44" height="44" align="left" alt="">**[資料助秘壓縮與解壓縮管理](https://github.com/achir1015/zms-archive)**<br><sub>ZIP/7Z/RAR/TAR/WIM 解壓縮與壓縮、密碼庫、壓縮前後掃毒、工作流程、右鍵選單（繁體中文）</sub> | `Windows` `Mac` `線上版` `iPhone` `iPad` `Android` | [⬇️ 下載 v1.0.0](https://github.com/achir1015/zms-archive/releases/tag/v1.0.0) ・ [🌐 線上版](https://achir1015.github.io/zms-archive/) |
+| <img src="https://achir1015.github.io/zms-projects/data/icons/zms-win11cai.png" width="44" height="44" align="left" alt="">**[資料助秘Windows11學習CAI](https://github.com/achir1015/zms-win11cai)**<br><sub>虛擬 Windows 11 練習平台＋52 課示範動畫與實作測驗，按錯即提示的 AI CAI 助秘</sub> | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v1.0.0](https://github.com/achir1015/zms-win11cai/releases/tag/v1.0.0) |
+| <img src="https://achir1015.github.io/zms-projects/data/icons/zms-projects.png" width="44" height="44" align="left" alt="">**[資料助秘專案彙整](https://github.com/achir1015/zms-projects)**<br><sub>彙整 GitHub 專案（README 主題、發佈版本、影片）、分類、六平台進度、待辦；MariaDB＋權限</sub> | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v1.4.0](https://github.com/achir1015/zms-projects/releases/tag/v1.4.0) ・ [🎬 影片](https://github.com/user-attachments/assets/e6c93ffa-3455-43ab-93ed-f8085f004e47) |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/zms-pycai.png" width="44" height="44" align="left" alt="">**[資料助秘Python設計師CAI](https://github.com/achir1015/zms-pycai)**<br><sub>59 課 Python 實作課程，AI CAI 助秘講解、示範、出題測驗（只提示不代寫），通過才進下一課…</sub> | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v1.0.0](https://github.com/achir1015/zms-pycai/releases/tag/v1.0.0) |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/zms-fbboard.png" width="44" height="44" align="left" alt="">**[資料助秘建立FB留言板](https://github.com/achir1015/zms-fbboard)**<br><sub>留言板×FB社團半自動發送＋線上留言板即時統計（Windows／macOS／線上版／iOS／Android）</sub> | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v1.1.0](https://github.com/achir1015/zms-fbboard/releases/tag/v1.1.0) |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/zms-screencam.png" width="44" height="44" align="left" alt="">**[資料助秘簡報與螢幕錄影](https://github.com/achir1015/zms-screencam)**<br><sub>簡報錄影、螢幕錄影、剪接、索引、註解、測驗、字幕動態特效，匯出 MP4／網頁播放器／SCORM；MCP AI 助理</sub> | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v1.1.1](https://github.com/achir1015/zms-screencam/releases/tag/v1.1.1) ・ [🎬 影片](https://github.com/user-attachments/assets/c1961618-6564-4bb7-9b72-e8fe81aa6b51) |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/zms-breakfast.png" width="44" height="44" align="left" alt="">**[資料助秘早餐店餐飲系統](https://github.com/achir1015/zms-breakfast)**<br><sub>出單分流（煎台／鐵板／飲料吧）、尖峰快速結帳、預約自取時段、熟客會員、線上預點、出單機備援</sub> | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v1.0.1](https://github.com/achir1015/zms-breakfast/releases/tag/v1.0.1) |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/zms-lyrics.png" width="44" height="44" align="left" alt="">**[資料助秘歌詞字幕編輯](https://github.com/achir1015/zms-lyrics)**<br><sub>仿 Aegisub 的卡拉OK歌詞字幕編輯，語音轉字幕、依波形細調、函數名稱套用卡拉OK特效、KTV 影片輸出、MCP</sub> | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v1.2.3](https://github.com/achir1015/zms-lyrics/releases/tag/v1.2.3) ・ [🎬 影片](https://github.com/user-attachments/assets/ec5e23c9-5a79-403f-8373-6d051679669c) |
-| <img src="https://achir1015.github.io/zms-projects/data/icons/zms-projects.png" width="44" height="44" align="left" alt="">**[資料助秘專案彙整](https://github.com/achir1015/zms-projects)**<br><sub>彙整 GitHub 專案（README 主題、發佈版本、影片）、分類、六平台進度、待辦；MariaDB＋權限</sub> | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v1.4.0](https://github.com/achir1015/zms-projects/releases/tag/v1.4.0) ・ [🎬 影片](https://github.com/user-attachments/assets/e6c93ffa-3455-43ab-93ed-f8085f004e47) |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/zms-office.png" width="44" height="44" align="left" alt="">**[資料助秘文件office彙整](https://github.com/achir1015/zms-office)**<br><sub>免費的 DataWord／DataExcel／DataPowerPoint／DataPDF／DataDiag…</sub> | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v0.9.2](https://github.com/achir1015/zms-office/releases/tag/v0.9.2) ・ [🎬 影片](https://github.com/user-attachments/assets/8c87f269-3076-4f11-92a7-58d5b29bd03f) |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/zms-data-assistant-blocks.png" width="44" height="44" align="left" alt="">**[資料助秘積木工具](https://github.com/achir1015/zms-data-assistant-blocks)** | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v1.0.0](https://github.com/achir1015/zms-data-assistant-blocks/releases/tag/v1.0.0) ・ [🎬 影片](https://github.com/user-attachments/assets/f794af4c-8d40-421c-a017-61648aec159a) |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/zms-suno-lyrics.png" width="44" height="44" align="left" alt="">**[Suno 歌詞產生器](https://github.com/achir1015/zms-suno-lyrics)** | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v1.2.6](https://github.com/achir1015/zms-suno-lyrics/releases/tag/v1.2.6) ・ [🎬 影片](https://github.com/user-attachments/assets/cfecc45d-2747-4fb0-8d7a-b40db7822199) |
@@ -94,7 +97,7 @@
 | <img src="https://achir1015.github.io/zms-projects/data/icons/zms-general-hr.png" width="44" height="44" align="left" alt="">**[資料助秘之一般公司人事薪資差勤](https://github.com/achir1015/zms-general-hr)**<br><sub>排班、GPS 打卡、請假加班、薪資、勞健保勞退、拋轉會計（Windows／Flet＋MariaDB）</sub> | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v1.1.0](https://github.com/achir1015/zms-general-hr/releases/tag/v1.1.0) |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/zms-accounting.png" width="44" height="44" align="left" alt="">**[資料助秘之一般公司會計](https://github.com/achir1015/zms-accounting)**<br><sub>單一公司總帳會計系統（Python＋Flet＋MariaDB），Windows 11 起，含導入說明與語音</sub> | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v1.4.1](https://github.com/achir1015/zms-accounting/releases/tag/v1.4.1) ・ [🎬 影片](https://github.com/user-attachments/assets/fc5a3e79-8b59-4b57-bb44-90c9a4caaaa1) |
 | <img src="https://achir1015.github.io/zms-projects/data/icons/zms-apparel-inventory.png" width="44" height="44" align="left" alt="">**[資料助秘工具之服飾業進銷存系統](https://github.com/achir1015/zms-apparel-inventory)**<br><sub>— Python + Flet + MariaDB（Windows／macOS），由舊 VD20 進銷存重寫</sub> | `Windows` `Mac` `iPhone` `iPad` `Android` | [⬇️ 下載 v0.6.1](https://github.com/achir1015/zms-apparel-inventory/releases/tag/v0.6.1) |
-| <img src="https://achir1015.github.io/zms-projects/data/icons/achir1015.png" width="44" height="44" align="left" alt="">**[吳玉柱的專案總覽](https://github.com/achir1015/achir1015)**<br><sub>（GitHub 個人首頁，由資料助秘專案彙整自動產生）</sub> | — | [🍎 App Store](https://apps.apple.com/tw/app/id6833281318) ・ [🎬 影片](https://www.youtube.com/playlist?list=PLMiXt5EIkXI0) |
+| <img src="https://achir1015.github.io/zms-projects/data/icons/achir1015.png" width="44" height="44" align="left" alt="">**[吳玉柱的專案總覽](https://github.com/achir1015/achir1015)**<br><sub>（GitHub 個人首頁，由資料助秘專案彙整自動產生）</sub> | — | [🎬 影片](https://www.youtube.com/playlist?list=PLMiXt5EIkXI0) |
 
 <a id="cat-E9818AE688B2"></a>
 
@@ -223,4 +226,4 @@
 
 ---
 
-<sub>這份總表由 <a href="https://github.com/achir1015/zms-projects">資料助秘專案彙整</a> 自動產生（2026-12-08 更新）。系統開發：吳玉柱 先生 與 Claude AI Opus 5.5</sub>
+<sub>這份總表由 <a href="https://github.com/achir1015/zms-projects">資料助秘專案彙整</a> 自動產生（2026-12-09 更新）。系統開發：吳玉柱 先生 與 Claude AI Opus 5.5</sub>
